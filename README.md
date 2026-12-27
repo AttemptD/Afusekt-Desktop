@@ -62,5 +62,5 @@ Windows 版会员权益与其他平台分开，请以当前客户端或购买页
 
 ## 帮助与反馈
 
-- [官方 Telegram 群](https://t.me/PayForAfusekt) · Windows 反馈 QQ 1群：`1043979217` 或 QQ 2群：`1141979713` · [官网帮助中心](https://www.afusekt.cn/AfuseKt/support/)
+- [官方 Telegram 群](https://t.me/PayForAfusekt) · Windows 反馈 QQ群：`1043979217` · [官网帮助中心](https://www.afusekt.cn/AfuseKt/support/)
 - 反馈请注明 Windows 版本、AfuseKt 版本、商店或 GitHub 安装来源，以及复现步骤。播放问题可附上显卡和显示器型号。请勿公开发送密码、验证码或访问令牌。
