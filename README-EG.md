@@ -61,5 +61,5 @@ Features and supported sources vary by platform. For an overview, see the [offic
 
 ## Help and feedback
 
-- [Official Telegram group](https://t.me/PayForAfusekt) · Windows feedback QQ group1: `1043979217` or QQ group2: `1141979713` · [Official support center](https://www.afusekt.cn/AfuseKt/support/)
+- [Official Telegram group](https://t.me/PayForAfusekt) · Windows feedback QQ group: `1043979217` · [Official support center](https://www.afusekt.cn/AfuseKt/support/)
 - For a bug report, include your Windows and AfuseKt versions, whether you installed from the Store or GitHub, and steps to reproduce. For playback problems, include your graphics hardware and display model if known. Do not post passwords, verification codes, or access tokens publicly.
