@@ -6,7 +6,8 @@
 
 > 这个仓库发布的是 **Windows 版**，不是 macOS 版。AfuseKt 用于管理和播放个人媒体，不提供影视资源。
 
-<p align="center"><img width="880" src="https://www.afusekt.cn/AfuseKt/img/hero/windows.webp" alt="AfuseKt Windows 继续观看和媒体库"></p>
+<p align="center"><img width="1536" height="1045" alt="image" src="https://github.com/user-attachments/assets/82d8f92e-f5e5-4311-914a-cbe86dbec134" />
+</p>
 
 ## 如何安装
 
@@ -32,19 +33,20 @@ Windows 版会员权益与其他平台分开，请以当前客户端或购买页
 ## 更多界面截图
 
 <p align="center">
-  <img width="48%" alt="AfuseKt Windows 界面截图 1" src="https://github.com/user-attachments/assets/bed7ce67-3342-4c14-84a7-8cb2821c0e19">
-  <img width="48%" alt="AfuseKt Windows 界面截图 2" src="https://github.com/user-attachments/assets/b0b568ad-d210-49e8-9c57-843d409b9469">
+  <img width="48%" alt="AfuseKt Windows 界面截图 1" src="https://github.com/user-attachments/assets/4973f71c-851a-4be2-b082-3b0506558ec5" />
+  <img width="48%" alt="AfuseKt Windows 界面截图 2" src="https://github.com/user-attachments/assets/40d6828c-a6ee-4ecb-829a-08f7b8bd6214" />
 </p>
 <p align="center">
-  <img width="48%" alt="AfuseKt Windows 界面截图 3" src="https://github.com/user-attachments/assets/f77e2cb1-a6e5-4cf0-9178-c9b05b4a7426">
-  <img width="48%" alt="AfuseKt Windows 界面截图 4" src="https://github.com/user-attachments/assets/355a0adf-c012-4cc9-80bb-339763079d0f">
+  <img width="48%" alt="AfuseKt Windows 界面截图 3" src="https://github.com/user-attachments/assets/d67991a9-ca49-42c8-a42f-fd79c96e4b74" />
+  <img width="48%" alt="AfuseKt Windows 界面截图 4" src="https://github.com/user-attachments/assets/714a1c91-add8-412f-abcc-577f900dd8ea" />
 </p>
 <p align="center">
-  <img width="48%" alt="AfuseKt Windows 界面截图 5" src="https://github.com/user-attachments/assets/2d2f8e5b-b839-4d20-8cb9-19158f2f985e">
-  <img width="48%" alt="AfuseKt Windows 界面截图 6" src="https://github.com/user-attachments/assets/4b790132-577e-4cd5-b01d-a9392da17060">
+  <img width="48%" alt="AfuseKt Windows 界面截图 5" src="https://github.com/user-attachments/assets/77bfb57f-e663-46c0-9b61-29204d3cac2c" />
+  <img width="48%" alt="AfuseKt Windows 界面截图 6" src="https://github.com/user-attachments/assets/725ad18e-77a2-4e84-b33e-3743c8aae0fc" />
 </p>
 <p align="center">
-  <img width="48%" alt="AfuseKt Windows 界面截图 7" src="https://github.com/user-attachments/assets/a4e93099-75a5-46c9-811d-f7d719fafdd8">
+  <img width="48%" alt="AfuseKt Windows 界面截图 7" src="https://github.com/user-attachments/assets/de0d7237-7e24-43a5-8735-58159eac8ec8" />
+  <img width="48%" alt="AfuseKt Windows 界面截图 8" src="https://github.com/user-attachments/assets/62e6a3ec-f211-4973-b27f-6fecbaddfe4e" />
 </p>
 
 ## 其他平台与下载
@@ -60,5 +62,5 @@ Windows 版会员权益与其他平台分开，请以当前客户端或购买页
 
 ## 帮助与反馈
 
-- [官方 Telegram 群](https://t.me/PayForAfusekt) · Windows 反馈 QQ 群：`1043979217` · [官网帮助中心](https://www.afusekt.cn/AfuseKt/support/)
+- [官方 Telegram 群](https://t.me/PayForAfusekt) · Windows 反馈 QQ 1群：`1043979217` 或 QQ 2群：`1141979713` · [官网帮助中心](https://www.afusekt.cn/AfuseKt/support/)
 - 反馈请注明 Windows 版本、AfuseKt 版本、商店或 GitHub 安装来源，以及复现步骤。播放问题可附上显卡和显示器型号。请勿公开发送密码、验证码或访问令牌。
